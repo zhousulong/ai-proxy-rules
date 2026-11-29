@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-11-28 02:30:29
-# 包含域名: 1359 个独立中转服务商根域名
+# 更新时间: 2026-11-29 01:03:27
+# 包含域名: 1369 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -49,6 +49,7 @@ payload:
   - DOMAIN-SUFFIX,68886868.xyz
   - DOMAIN-SUFFIX,711ev.com
   - DOMAIN-SUFFIX,756777.xyz
+  - DOMAIN-SUFFIX,77625.xyz
   - DOMAIN-SUFFIX,78code.cc
   - DOMAIN-SUFFIX,790053500.com
   - DOMAIN-SUFFIX,88996.cloud
@@ -60,6 +61,7 @@ payload:
   - DOMAIN-SUFFIX,8yes.cc
   - DOMAIN-SUFFIX,9527code.com
   - DOMAIN-SUFFIX,97api.com
+  - DOMAIN-SUFFIX,98742xx.online
   - DOMAIN-SUFFIX,987xyz.com
   - DOMAIN-SUFFIX,988236.xyz
   - DOMAIN-SUFFIX,988665.xyz
@@ -71,6 +73,7 @@ payload:
   - DOMAIN-SUFFIX,a6api.com
   - DOMAIN-SUFFIX,aabao.top
   - DOMAIN-SUFFIX,abnt.it
+  - DOMAIN-SUFFIX,agentgate.cc
   - DOMAIN-SUFFIX,agentrouter.org
   - DOMAIN-SUFFIX,aggretoken.com
   - DOMAIN-SUFFIX,ai-one.vip
@@ -144,6 +147,7 @@ payload:
   - DOMAIN-SUFFIX,aitechflux.com
   - DOMAIN-SUFFIX,aitoke.top
   - DOMAIN-SUFFIX,aitokensflux.com
+  - DOMAIN-SUFFIX,aiwmh.com
   - DOMAIN-SUFFIX,aiwts.com
   - DOMAIN-SUFFIX,aiwuje.com
   - DOMAIN-SUFFIX,aixia.tech
@@ -487,6 +491,7 @@ payload:
   - DOMAIN-SUFFIX,flymux.com
   - DOMAIN-SUFFIX,flyshop.chat
   - DOMAIN-SUFFIX,fnuu.net
+  - DOMAIN-SUFFIX,folkbench.com
   - DOMAIN-SUFFIX,fontshare.com
   - DOMAIN-SUFFIX,foropencode.com
   - DOMAIN-SUFFIX,freemodel.dev
@@ -966,6 +971,7 @@ payload:
   - DOMAIN-SUFFIX,puff.win
   - DOMAIN-SUFFIX,pulseneko.com
   - DOMAIN-SUFFIX,pydaxing.com
+  - DOMAIN-SUFFIX,qcode.cc
   - DOMAIN-SUFFIX,qdrant.tech
   - DOMAIN-SUFFIX,qianfufu.com
   - DOMAIN-SUFFIX,qianweikeji.fun
@@ -1000,6 +1006,7 @@ payload:
   - DOMAIN-SUFFIX,rayinai.com
   - DOMAIN-SUFFIX,rcouyi.com
   - DOMAIN-SUFFIX,realquickapi.com
+  - DOMAIN-SUFFIX,redapi.vip
   - DOMAIN-SUFFIX,relayapi.app
   - DOMAIN-SUFFIX,relaybases.com
   - DOMAIN-SUFFIX,relaydance.com
@@ -1147,6 +1154,7 @@ payload:
   - DOMAIN-SUFFIX,tokenfreeperday.com
   - DOMAIN-SUFFIX,tokenfty.net
   - DOMAIN-SUFFIX,tokenmarket.cheap
+  - DOMAIN-SUFFIX,tokenmilo.com
   - DOMAIN-SUFFIX,tokenmix.ai
   - DOMAIN-SUFFIX,tokenports.cc
   - DOMAIN-SUFFIX,tokenrouter.com
@@ -1227,6 +1235,7 @@ payload:
   - DOMAIN-SUFFIX,weelinking.com
   - DOMAIN-SUFFIX,wegoo.site
   - DOMAIN-SUFFIX,weijiekk.xyz
+  - DOMAIN-SUFFIX,weiwan.me
   - DOMAIN-SUFFIX,wellapi.ai
   - DOMAIN-SUFFIX,wenmodel.com
   - DOMAIN-SUFFIX,whatai.cc
@@ -1310,6 +1319,7 @@ payload:
   - DOMAIN-SUFFIX,yibuapi.com
   - DOMAIN-SUFFIX,yihubang.top
   - DOMAIN-SUFFIX,yimingtalk.online
+  - DOMAIN-SUFFIX,yingsuan.top
   - DOMAIN-SUFFIX,yinli.one
   - DOMAIN-SUFFIX,yisama.asia
   - DOMAIN-SUFFIX,yjs.im
