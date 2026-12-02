@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.list - 纯海外/免翻分流版)
-# 更新时间: 2026-12-01 09:16:29
-# 包含域名: 1417 个独立中转服务商根域名
+# 更新时间: 2026-12-02 15:57:47
+# 包含域名: 1426 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Loon / Surge / Shadowrocket / Clash 等
 # 数据来源聚合:
@@ -19,6 +19,7 @@
 DOMAIN-SUFFIX,0-0.pro
 DOMAIN-SUFFIX,050602.xyz
 DOMAIN-SUFFIX,0ait.com
+DOMAIN-SUFFIX,1008.me
 DOMAIN-SUFFIX,1024token.club
 DOMAIN-SUFFIX,123api.co
 DOMAIN-SUFFIX,123everything.com
@@ -182,6 +183,7 @@ DOMAIN-SUFFIX,api-hub.asia
 DOMAIN-SUFFIX,api-models.com
 DOMAIN-SUFFIX,api-route.com
 DOMAIN-SUFFIX,api-top.com
+DOMAIN-SUFFIX,api-yili.top
 DOMAIN-SUFFIX,api.airforce
 DOMAIN-SUFFIX,api.foo
 DOMAIN-SUFFIX,api000.com
@@ -215,6 +217,7 @@ DOMAIN-SUFFIX,apiqik.online
 DOMAIN-SUFFIX,apirouter.ai
 DOMAIN-SUFFIX,apirouter.chat
 DOMAIN-SUFFIX,apirove.com
+DOMAIN-SUFFIX,apispace.top
 DOMAIN-SUFFIX,apistudio.vip
 DOMAIN-SUFFIX,apito.ai
 DOMAIN-SUFFIX,apitoken.ai
@@ -257,6 +260,7 @@ DOMAIN-SUFFIX,bettertoken.ai
 DOMAIN-SUFFIX,beyondcone.top
 DOMAIN-SUFFIX,bianxie.ai
 DOMAIN-SUFFIX,bianxieai.com
+DOMAIN-SUFFIX,bigmodel.ltd
 DOMAIN-SUFFIX,bikip.pro
 DOMAIN-SUFFIX,bistrocode.online
 DOMAIN-SUFFIX,biubiu.best
@@ -275,6 +279,7 @@ DOMAIN-SUFFIX,bossclaw.org
 DOMAIN-SUFFIX,botcf.com
 DOMAIN-SUFFIX,boxying.com
 DOMAIN-SUFFIX,buddybackend.cloud
+DOMAIN-SUFFIX,budgetai.cc
 DOMAIN-SUFFIX,buliangrenai.com
 DOMAIN-SUFFIX,burncloud.com
 DOMAIN-SUFFIX,buytoken.work
@@ -325,6 +330,7 @@ DOMAIN-SUFFIX,chatnewai.com
 DOMAIN-SUFFIX,chatshare.one
 DOMAIN-SUFFIX,cheapbuddy.cc
 DOMAIN-SUFFIX,cheaprouter.cc
+DOMAIN-SUFFIX,chengxuji.space
 DOMAIN-SUFFIX,chenhijsdjklasdjkapsojdoa.asia
 DOMAIN-SUFFIX,chenyiapi.com
 DOMAIN-SUFFIX,cherry-ai.com
@@ -336,6 +342,7 @@ DOMAIN-SUFFIX,chienapi.top
 DOMAIN-SUFFIX,china-ai-arbitrage.xyz
 DOMAIN-SUFFIX,chinaz.net
 DOMAIN-SUFFIX,chrouter.com
+DOMAIN-SUFFIX,chuangxiangai.asia
 DOMAIN-SUFFIX,chumenwenwen.com
 DOMAIN-SUFFIX,chutes.ai
 DOMAIN-SUFFIX,chuyel.top
@@ -466,10 +473,10 @@ DOMAIN-SUFFIX,duckcoding.ai
 DOMAIN-SUFFIX,duckcoding.com
 DOMAIN-SUFFIX,duckdns.org
 DOMAIN-SUFFIX,dunduntoken.com
-DOMAIN-SUFFIX,dwtl.cc
 DOMAIN-SUFFIX,dxlingxiapi.top
 DOMAIN-SUFFIX,dzzi.ai
 DOMAIN-SUFFIX,dzzi.org
+DOMAIN-SUFFIX,eastx.ai
 DOMAIN-SUFFIX,easy-token.com
 DOMAIN-SUFFIX,easyai.host
 DOMAIN-SUFFIX,easyart.cc
@@ -510,7 +517,6 @@ DOMAIN-SUFFIX,folkbench.com
 DOMAIN-SUFFIX,fontshare.com
 DOMAIN-SUFFIX,foropencode.com
 DOMAIN-SUFFIX,freemodel.dev
-DOMAIN-SUFFIX,frontier-intelligence.tech
 DOMAIN-SUFFIX,fuckyou.one
 DOMAIN-SUFFIX,fuelapi.top
 DOMAIN-SUFFIX,fuka.win
@@ -574,6 +580,7 @@ DOMAIN-SUFFIX,growupapi.ltd
 DOMAIN-SUFFIX,gu28.top
 DOMAIN-SUFFIX,guaihub.com
 DOMAIN-SUFFIX,guaiyun.cc
+DOMAIN-SUFFIX,guantian.vip
 DOMAIN-SUFFIX,gueai.com
 DOMAIN-SUFFIX,guoneiapi.com
 DOMAIN-SUFFIX,guyscode.com
@@ -661,7 +668,6 @@ DOMAIN-SUFFIX,jiugx.com
 DOMAIN-SUFFIX,jiushi.xin
 DOMAIN-SUFFIX,jixiangai.xyz
 DOMAIN-SUFFIX,jizhiapi.site
-DOMAIN-SUFFIX,jmpb-szb.com
 DOMAIN-SUFFIX,jojocode.com
 DOMAIN-SUFFIX,jokers.pub
 DOMAIN-SUFFIX,juaiapi.com
@@ -717,10 +723,12 @@ DOMAIN-SUFFIX,langziapi.online
 DOMAIN-SUFFIX,lantapi.top
 DOMAIN-SUFFIX,lanxiu.cc
 DOMAIN-SUFFIX,lanyiapi.com
+DOMAIN-SUFFIX,laomiaoai.com
 DOMAIN-SUFFIX,laozhang.ai
 DOMAIN-SUFFIX,last-api.ai
 DOMAIN-SUFFIX,latentide.com
 DOMAIN-SUFFIX,latix.ai
+DOMAIN-SUFFIX,layso.ai
 DOMAIN-SUFFIX,lconai.com
 DOMAIN-SUFFIX,learn-ai.top
 DOMAIN-SUFFIX,leessmin.com
@@ -736,6 +744,7 @@ DOMAIN-SUFFIX,librechat.ai
 DOMAIN-SUFFIX,licensebuttons.net
 DOMAIN-SUFFIX,limiao.net
 DOMAIN-SUFFIX,lingshuapi.com
+DOMAIN-SUFFIX,lingsuan.top
 DOMAIN-SUFFIX,lingyicai.xyz
 DOMAIN-SUFFIX,lingzhouai.com
 DOMAIN-SUFFIX,linianai.com
@@ -799,6 +808,7 @@ DOMAIN-SUFFIX,mentalout.top
 DOMAIN-SUFFIX,meow61.my
 DOMAIN-SUFFIX,meta-api.vip
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,mgoole.com
 DOMAIN-SUFFIX,mhoo.cc
 DOMAIN-SUFFIX,micuapi.ai
 DOMAIN-SUFFIX,midaccs.com
@@ -854,6 +864,7 @@ DOMAIN-SUFFIX,mytokens.cc
 DOMAIN-SUFFIX,mzhcloud.com
 DOMAIN-SUFFIX,mziapi.com
 DOMAIN-SUFFIX,mzlone.top
+DOMAIN-SUFFIX,mzlynk.top
 DOMAIN-SUFFIX,n1n.ai
 DOMAIN-SUFFIX,naapi.cc
 DOMAIN-SUFFIX,namax.ai
@@ -1014,7 +1025,6 @@ DOMAIN-SUFFIX,qingyuntop.top
 DOMAIN-SUFFIX,qiniu.com
 DOMAIN-SUFFIX,qinzhiai.com
 DOMAIN-SUFFIX,qiorigin.com
-DOMAIN-SUFFIX,qiqiai.top
 DOMAIN-SUFFIX,qiuqiutoken.net
 DOMAIN-SUFFIX,qiyiguo.uk
 DOMAIN-SUFFIX,qlhazycoder.top
@@ -1061,9 +1071,9 @@ DOMAIN-SUFFIX,routescope.ai
 DOMAIN-SUFFIX,rsiai.net
 DOMAIN-SUFFIX,rsupai.top
 DOMAIN-SUFFIX,rtoc.cc
-DOMAIN-SUFFIX,ruishiglobal.com
 DOMAIN-SUFFIX,runapi.co
 DOMAIN-SUFFIX,runapi.host
+DOMAIN-SUFFIX,runapi.to
 DOMAIN-SUFFIX,ruoli.dev
 DOMAIN-SUFFIX,saki.lat
 DOMAIN-SUFFIX,sakura886.site
@@ -1097,6 +1107,7 @@ DOMAIN-SUFFIX,sillydream.top
 DOMAIN-SUFFIX,siphot.com
 DOMAIN-SUFFIX,sixthsense-llm.com
 DOMAIN-SUFFIX,sky1818.com
+DOMAIN-SUFFIX,skyapi.asia
 DOMAIN-SUFFIX,slack.com
 DOMAIN-SUFFIX,slomerex.xyz
 DOMAIN-SUFFIX,smart-agi.com
@@ -1157,7 +1168,6 @@ DOMAIN-SUFFIX,telegram.me
 DOMAIN-SUFFIX,tenzen.ai
 DOMAIN-SUFFIX,terminal.pub
 DOMAIN-SUFFIX,testvideo.site
-DOMAIN-SUFFIX,thestocklist.site
 DOMAIN-SUFFIX,thinkai.tv
 DOMAIN-SUFFIX,thqllm.com
 DOMAIN-SUFFIX,tian-shu.org
@@ -1223,7 +1233,6 @@ DOMAIN-SUFFIX,umapis.com
 DOMAIN-SUFFIX,umiluxury.com
 DOMAIN-SUFFIX,uncensoredlabs.dev
 DOMAIN-SUFFIX,uniapi.ai
-DOMAIN-SUFFIX,uniqueding.xyz
 DOMAIN-SUFFIX,unorouter.ai
 DOMAIN-SUFFIX,unorouter.com
 DOMAIN-SUFFIX,upma.site
@@ -1324,6 +1333,7 @@ DOMAIN-SUFFIX,ximo.mom
 DOMAIN-SUFFIX,xingchikaquan.work
 DOMAIN-SUFFIX,xingcyj.com
 DOMAIN-SUFFIX,xinggangai.com
+DOMAIN-SUFFIX,xingkongig.cc
 DOMAIN-SUFFIX,xingnian.vip
 DOMAIN-SUFFIX,xingwan.store
 DOMAIN-SUFFIX,xingya.site
@@ -1355,8 +1365,6 @@ DOMAIN-SUFFIX,xyc.ai
 DOMAIN-SUFFIX,xychatai.com
 DOMAIN-SUFFIX,xyusec.com
 DOMAIN-SUFFIX,yancc.cloud
-DOMAIN-SUFFIX,yansd666.com
-DOMAIN-SUFFIX,yansd666.top
 DOMAIN-SUFFIX,yaochenai.xyz
 DOMAIN-SUFFIX,yes.vg
 DOMAIN-SUFFIX,yetoken.vip
@@ -1378,6 +1386,7 @@ DOMAIN-SUFFIX,ytea.top
 DOMAIN-SUFFIX,yuandianapi.com
 DOMAIN-SUFFIX,yuboar.com
 DOMAIN-SUFFIX,yuegle.com
+DOMAIN-SUFFIX,yuhe.win
 DOMAIN-SUFFIX,yujianwudi.top
 DOMAIN-SUFFIX,yuli.host
 DOMAIN-SUFFIX,yunai.chat
