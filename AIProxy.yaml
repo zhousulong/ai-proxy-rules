@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-03 20:27:06
-# 包含域名: 1416 个独立中转服务商根域名
+# 更新时间: 2026-12-05 02:16:34
+# 包含域名: 1410 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -76,6 +76,7 @@ payload:
   - DOMAIN-SUFFIX,9m8m.com
   - DOMAIN-SUFFIX,a2agent.me
   - DOMAIN-SUFFIX,a6api.com
+  - DOMAIN-SUFFIX,a6api.vip
   - DOMAIN-SUFFIX,aabao.top
   - DOMAIN-SUFFIX,abnt.it
   - DOMAIN-SUFFIX,agentgate.cc
@@ -144,7 +145,7 @@ payload:
   - DOMAIN-SUFFIX,aisa.one
   - DOMAIN-SUFFIX,aisafa.xyz
   - DOMAIN-SUFFIX,aisharing.top
-  - DOMAIN-SUFFIX,aishenji.top
+  - DOMAIN-SUFFIX,aishenji.ai
   - DOMAIN-SUFFIX,aiskt.com
   - DOMAIN-SUFFIX,aisonnet.org
   - DOMAIN-SUFFIX,aispeech.com
@@ -265,7 +266,6 @@ payload:
   - DOMAIN-SUFFIX,blackaicoding.com
   - DOMAIN-SUFFIX,blankapi.com
   - DOMAIN-SUFFIX,bltcy.ai
-  - DOMAIN-SUFFIX,bltcy.top
   - DOMAIN-SUFFIX,bluedoai.com
   - DOMAIN-SUFFIX,bnwu.top
   - DOMAIN-SUFFIX,boft.ai
@@ -317,7 +317,6 @@ payload:
   - DOMAIN-SUFFIX,chaiquan.cc
   - DOMAIN-SUFFIX,chancexj.com
   - DOMAIN-SUFFIX,chaofanshou.com
-  - DOMAIN-SUFFIX,chaoye.xyz
   - DOMAIN-SUFFIX,chaozhi.chat
   - DOMAIN-SUFFIX,chaozhiyuanai.com
   - DOMAIN-SUFFIX,character.ai
@@ -689,7 +688,6 @@ payload:
   - DOMAIN-SUFFIX,keuapi.com
   - DOMAIN-SUFFIX,keymind.cc
   - DOMAIN-SUFFIX,kfcv50.link
-  - DOMAIN-SUFFIX,kg-api.cloud
   - DOMAIN-SUFFIX,kie.ai
   - DOMAIN-SUFFIX,kimiseek.app
   - DOMAIN-SUFFIX,kiosapi.com
@@ -803,7 +801,6 @@ payload:
   - DOMAIN-SUFFIX,mgoole.com
   - DOMAIN-SUFFIX,mhoo.cc
   - DOMAIN-SUFFIX,micuapi.ai
-  - DOMAIN-SUFFIX,midaccs.com
   - DOMAIN-SUFFIX,midalo.ai
   - DOMAIN-SUFFIX,middleman.asia
   - DOMAIN-SUFFIX,mikuapi.org
@@ -853,7 +850,6 @@ payload:
   - DOMAIN-SUFFIX,mxzzz.xyz
   - DOMAIN-SUFFIX,myflowerai.cc
   - DOMAIN-SUFFIX,myopenai.cc
-  - DOMAIN-SUFFIX,mytokens.cc
   - DOMAIN-SUFFIX,mzhcloud.com
   - DOMAIN-SUFFIX,mziapi.com
   - DOMAIN-SUFFIX,mzlone.top
@@ -1102,7 +1098,6 @@ payload:
   - DOMAIN-SUFFIX,slack.com
   - DOMAIN-SUFFIX,slomerex.xyz
   - DOMAIN-SUFFIX,smart-agi.com
-  - DOMAIN-SUFFIX,socap.top
   - DOMAIN-SUFFIX,soleapi.com
   - DOMAIN-SUFFIX,songbey.com
   - DOMAIN-SUFFIX,songsongai.com
@@ -1216,11 +1211,11 @@ payload:
   - DOMAIN-SUFFIX,tuokeapi.com
   - DOMAIN-SUFFIX,twilio.com
   - DOMAIN-SUFFIX,twskyhope.top
-  - DOMAIN-SUFFIX,uglycat.cc
   - DOMAIN-SUFFIX,uiuiapi.com
   - DOMAIN-SUFFIX,uiuihao.com
   - DOMAIN-SUFFIX,ulastai.com
   - DOMAIN-SUFFIX,umapis.com
+  - DOMAIN-SUFFIX,umiluxury.com
   - DOMAIN-SUFFIX,uncensoredlabs.dev
   - DOMAIN-SUFFIX,uniapi.ai
   - DOMAIN-SUFFIX,unorouter.ai
@@ -1233,7 +1228,6 @@ payload:
   - DOMAIN-SUFFIX,uuapi.io
   - DOMAIN-SUFFIX,uuapi.net
   - DOMAIN-SUFFIX,uucode.org
-  - DOMAIN-SUFFIX,v1api.cc
   - DOMAIN-SUFFIX,v1chat.cc
   - DOMAIN-SUFFIX,v3.cm
   - DOMAIN-SUFFIX,v36.cm
