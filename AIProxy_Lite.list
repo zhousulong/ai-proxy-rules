@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 精选高频第三方 AI API 中转分流规则 (AIProxy_Lite.list - 纯海外/免翻分流版)
-# 更新时间: 2026-12-05 02:16:34
-# 包含域名: 784 个高频/多源收录中转站根域名
+# 更新时间: 2026-12-06 01:29:38
+# 包含域名: 786 个高频/多源收录中转站根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Loon / Surge / Shadowrocket / Clash 等
 # ==================================================================
@@ -150,6 +150,7 @@ DOMAIN-SUFFIX,boombit.online
 DOMAIN-SUFFIX,boottoken.com
 DOMAIN-SUFFIX,botcf.com
 DOMAIN-SUFFIX,boxying.com
+DOMAIN-SUFFIX,brocod.ing
 DOMAIN-SUFFIX,buddybackend.cloud
 DOMAIN-SUFFIX,budgetai.cc
 DOMAIN-SUFFIX,burncloud.com
@@ -471,6 +472,7 @@ DOMAIN-SUFFIX,nebius.com
 DOMAIN-SUFFIX,nekoapi.com
 DOMAIN-SUFFIX,nervgate.com
 DOMAIN-SUFFIX,new.bi
+DOMAIN-SUFFIX,newcli.com
 DOMAIN-SUFFIX,nexfaro.com
 DOMAIN-SUFFIX,nexotoken.net
 DOMAIN-SUFFIX,nextpro.top

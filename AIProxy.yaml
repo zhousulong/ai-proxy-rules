@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-05 02:16:34
-# 包含域名: 1410 个独立中转服务商根域名
+# 更新时间: 2026-12-06 01:29:38
+# 包含域名: 1412 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -150,6 +150,7 @@ payload:
   - DOMAIN-SUFFIX,aisonnet.org
   - DOMAIN-SUFFIX,aispeech.com
   - DOMAIN-SUFFIX,aispider.xyz
+  - DOMAIN-SUFFIX,aisuhui.com
   - DOMAIN-SUFFIX,aisz.mom
   - DOMAIN-SUFFIX,aitechflux.com
   - DOMAIN-SUFFIX,aitoke.top
@@ -275,6 +276,7 @@ payload:
   - DOMAIN-SUFFIX,bossclaw.org
   - DOMAIN-SUFFIX,botcf.com
   - DOMAIN-SUFFIX,boxying.com
+  - DOMAIN-SUFFIX,brocod.ing
   - DOMAIN-SUFFIX,buddybackend.cloud
   - DOMAIN-SUFFIX,budgetai.cc
   - DOMAIN-SUFFIX,buliangrenai.com
