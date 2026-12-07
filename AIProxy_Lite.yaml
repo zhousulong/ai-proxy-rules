@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 精选高频第三方 AI API 中转分流规则 (AIProxy_Lite.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-06 01:29:38
-# 包含域名: 786 个高频/多源收录中转站根域名
+# 更新时间: 2026-12-07 01:45:32
+# 包含域名: 797 个高频/多源收录中转站根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -12,6 +12,7 @@ payload:
   - DOMAIN-SUFFIX,12ai.org
   - DOMAIN-SUFFIX,131518.xyz
   - DOMAIN-SUFFIX,147ai.com
+  - DOMAIN-SUFFIX,1zheai.com
   - DOMAIN-SUFFIX,200395.xyz
   - DOMAIN-SUFFIX,27api.com
   - DOMAIN-SUFFIX,2dou.net
@@ -49,6 +50,7 @@ payload:
   - DOMAIN-SUFFIX,ai98pro.xyz
   - DOMAIN-SUFFIX,aiapi-pro.com
   - DOMAIN-SUFFIX,aiapi.world
+  - DOMAIN-SUFFIX,aiapihub.site
   - DOMAIN-SUFFIX,aiapipk.com
   - DOMAIN-SUFFIX,aiberm.com
   - DOMAIN-SUFFIX,aiboys.xyz
@@ -279,6 +281,7 @@ payload:
   - DOMAIN-SUFFIX,foropencode.com
   - DOMAIN-SUFFIX,freemodel.dev
   - DOMAIN-SUFFIX,fuckyou.one
+  - DOMAIN-SUFFIX,fuelapi.top
   - DOMAIN-SUFFIX,fuka.win
   - DOMAIN-SUFFIX,fulitimes.com
   - DOMAIN-SUFFIX,fusecode.cc
@@ -313,6 +316,7 @@ payload:
   - DOMAIN-SUFFIX,gptuu.com
   - DOMAIN-SUFFIX,gptxai.cc
   - DOMAIN-SUFFIX,gptzzz.ai
+  - DOMAIN-SUFFIX,grooroute.com
   - DOMAIN-SUFFIX,gu28.top
   - DOMAIN-SUFFIX,guantian.vip
   - DOMAIN-SUFFIX,gueai.com
@@ -354,6 +358,7 @@ payload:
   - DOMAIN-SUFFIX,ifopen.ai
   - DOMAIN-SUFFIX,iisbo.com
   - DOMAIN-SUFFIX,ikuncode.cc
+  - DOMAIN-SUFFIX,impact-relay.com
   - DOMAIN-SUFFIX,improvado.io
   - DOMAIN-SUFFIX,infai.cc
   - DOMAIN-SUFFIX,input.im
@@ -414,6 +419,7 @@ payload:
   - DOMAIN-SUFFIX,luciferai.cc
   - DOMAIN-SUFFIX,luckydomi.com
   - DOMAIN-SUFFIX,lukyface.com
+  - DOMAIN-SUFFIX,lulucoding.com
   - DOMAIN-SUFFIX,lumdatech.com
   - DOMAIN-SUFFIX,luxerycaseglobal.com
   - DOMAIN-SUFFIX,lyapunov-vector.com
@@ -570,6 +576,7 @@ payload:
   - DOMAIN-SUFFIX,raozheng.top
   - DOMAIN-SUFFIX,rayinai.com
   - DOMAIN-SUFFIX,rcouyi.com
+  - DOMAIN-SUFFIX,reapi.ai
   - DOMAIN-SUFFIX,redapi.vip
   - DOMAIN-SUFFIX,relaydance.com
   - DOMAIN-SUFFIX,relayfor.xyz
@@ -633,6 +640,7 @@ payload:
   - DOMAIN-SUFFIX,taomu.xyz
   - DOMAIN-SUFFIX,tbench.ai
   - DOMAIN-SUFFIX,teamorouter.com
+  - DOMAIN-SUFFIX,teapotrouter.com
   - DOMAIN-SUFFIX,telangpuapi.com
   - DOMAIN-SUFFIX,thqllm.com
   - DOMAIN-SUFFIX,tian-shu.org
@@ -653,6 +661,7 @@ payload:
   - DOMAIN-SUFFIX,tokenports.cc
   - DOMAIN-SUFFIX,tokens-forge.com
   - DOMAIN-SUFFIX,tokensos.net
+  - DOMAIN-SUFFIX,toklab.ai
   - DOMAIN-SUFFIX,tokone.ai
   - DOMAIN-SUFFIX,tomchat.fun
   - DOMAIN-SUFFIX,tongapi.com
@@ -746,11 +755,13 @@ payload:
   - DOMAIN-SUFFIX,xyc.ai
   - DOMAIN-SUFFIX,xyusec.com
   - DOMAIN-SUFFIX,yancc.cloud
+  - DOMAIN-SUFFIX,yanzhouapi.com
   - DOMAIN-SUFFIX,yaochenai.xyz
   - DOMAIN-SUFFIX,yes.vg
   - DOMAIN-SUFFIX,yetoken.vip
   - DOMAIN-SUFFIX,yfcym.top
   - DOMAIN-SUFFIX,yibuapi.com
+  - DOMAIN-SUFFIX,yiluapi.top
   - DOMAIN-SUFFIX,yimingtalk.online
   - DOMAIN-SUFFIX,yingsuan.top
   - DOMAIN-SUFFIX,yinli.one
