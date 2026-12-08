@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-07 01:45:32
-# 包含域名: 1422 个独立中转服务商根域名
+# 更新时间: 2026-12-08 06:40:43
+# 包含域名: 1417 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -59,7 +59,6 @@ payload:
   - DOMAIN-SUFFIX,790053500.com
   - DOMAIN-SUFFIX,88996.cloud
   - DOMAIN-SUFFIX,88996api.cloud
-  - DOMAIN-SUFFIX,88api.ai
   - DOMAIN-SUFFIX,88code.org
   - DOMAIN-SUFFIX,8s.hk
   - DOMAIN-SUFFIX,8stoken.com
@@ -162,7 +161,6 @@ payload:
   - DOMAIN-SUFFIX,aiwts.com
   - DOMAIN-SUFFIX,aiwuje.com
   - DOMAIN-SUFFIX,aixia.tech
-  - DOMAIN-SUFFIX,aixj.vip
   - DOMAIN-SUFFIX,aixlau.me
   - DOMAIN-SUFFIX,aixor.dev
   - DOMAIN-SUFFIX,aixzapi.top
@@ -451,6 +449,7 @@ payload:
   - DOMAIN-SUFFIX,discordtool.vip
   - DOMAIN-SUFFIX,dit.ai
   - DOMAIN-SUFFIX,dli.li
+  - DOMAIN-SUFFIX,dmapi.ai
   - DOMAIN-SUFFIX,dmc.cc
   - DOMAIN-SUFFIX,dmduck.com
   - DOMAIN-SUFFIX,dmxapi.com
@@ -608,7 +607,6 @@ payload:
   - DOMAIN-SUFFIX,helpcoder.cc
   - DOMAIN-SUFFIX,henapi.com
   - DOMAIN-SUFFIX,heygen.com
-  - DOMAIN-SUFFIX,heyroute.ai
   - DOMAIN-SUFFIX,hezubus.cc
   - DOMAIN-SUFFIX,hi-code.cc
   - DOMAIN-SUFFIX,hiapi.ai
@@ -741,7 +739,6 @@ payload:
   - DOMAIN-SUFFIX,librechat.ai
   - DOMAIN-SUFFIX,licensebuttons.net
   - DOMAIN-SUFFIX,limiao.net
-  - DOMAIN-SUFFIX,lingshuapi.com
   - DOMAIN-SUFFIX,lingyicai.xyz
   - DOMAIN-SUFFIX,lingzhouai.com
   - DOMAIN-SUFFIX,linianai.com
@@ -794,7 +791,6 @@ payload:
   - DOMAIN-SUFFIX,maya.today
   - DOMAIN-SUFFIX,maynor1024.live
   - DOMAIN-SUFFIX,mazal.lol
-  - DOMAIN-SUFFIX,mcgrox.top
   - DOMAIN-SUFFIX,meai.cloud
   - DOMAIN-SUFFIX,megallm.io
   - DOMAIN-SUFFIX,megvii.com
@@ -980,8 +976,6 @@ payload:
   - DOMAIN-SUFFIX,pdhlzy.com
   - DOMAIN-SUFFIX,pezayo.com
   - DOMAIN-SUFFIX,pie-xian.com
-  - DOMAIN-SUFFIX,pikaqiu.shop
-  - DOMAIN-SUFFIX,pincc.ai
   - DOMAIN-SUFFIX,pinecone.io
   - DOMAIN-SUFFIX,pingcode.ai
   - DOMAIN-SUFFIX,pipellm.ai
@@ -1204,7 +1198,6 @@ payload:
   - DOMAIN-SUFFIX,tokone.ai
   - DOMAIN-SUFFIX,tomchat.fun
   - DOMAIN-SUFFIX,tonbirds.com
-  - DOMAIN-SUFFIX,tongapi.com
   - DOMAIN-SUFFIX,tongyuye.com
   - DOMAIN-SUFFIX,toter.me
   - DOMAIN-SUFFIX,totokens.cc
@@ -1291,6 +1284,7 @@ payload:
   - DOMAIN-SUFFIX,woofapi.com
   - DOMAIN-SUFFIX,worldbase.ai
   - DOMAIN-SUFFIX,worldclaw.ai
+  - DOMAIN-SUFFIX,wowaiai.com
   - DOMAIN-SUFFIX,wqdsjhaoai.site
   - DOMAIN-SUFFIX,wuai.ai
   - DOMAIN-SUFFIX,wuaiai.net
@@ -1381,6 +1375,7 @@ payload:
   - DOMAIN-SUFFIX,yousebaby.com
   - DOMAIN-SUFFIX,ytea.top
   - DOMAIN-SUFFIX,yuandianapi.com
+  - DOMAIN-SUFFIX,yuanqiaoyun.com
   - DOMAIN-SUFFIX,yuboar.com
   - DOMAIN-SUFFIX,yuegle.com
   - DOMAIN-SUFFIX,yuhe.win

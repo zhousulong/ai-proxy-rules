@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 精选高频第三方 AI API 中转分流规则 (AIProxy_Lite.list - 纯海外/免翻分流版)
-# 更新时间: 2026-12-07 01:45:32
-# 包含域名: 797 个高频/多源收录中转站根域名
+# 更新时间: 2026-12-08 06:40:43
+# 包含域名: 791 个高频/多源收录中转站根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Loon / Surge / Shadowrocket / Clash 等
 # ==================================================================
@@ -29,7 +29,6 @@ DOMAIN-SUFFIX,77625.xyz
 DOMAIN-SUFFIX,78code.cc
 DOMAIN-SUFFIX,790053500.com
 DOMAIN-SUFFIX,88996.cloud
-DOMAIN-SUFFIX,88api.ai
 DOMAIN-SUFFIX,9527.codes
 DOMAIN-SUFFIX,9527code.com
 DOMAIN-SUFFIX,97api.com
@@ -81,9 +80,7 @@ DOMAIN-SUFFIX,aishenji.ai
 DOMAIN-SUFFIX,aispeech.com
 DOMAIN-SUFFIX,aisz.mom
 DOMAIN-SUFFIX,aiwmh.com
-DOMAIN-SUFFIX,aiwts.com
 DOMAIN-SUFFIX,aixia.tech
-DOMAIN-SUFFIX,aixj.vip
 DOMAIN-SUFFIX,aixlau.me
 DOMAIN-SUFFIX,aixor.dev
 DOMAIN-SUFFIX,aiyoyoo.com
@@ -244,6 +241,7 @@ DOMAIN-SUFFIX,diegeai.com
 DOMAIN-SUFFIX,digitalcats.cc
 DOMAIN-SUFFIX,digitalocean.com
 DOMAIN-SUFFIX,discordtool.vip
+DOMAIN-SUFFIX,dmapi.ai
 DOMAIN-SUFFIX,dmxapi.com
 DOMAIN-SUFFIX,dogenet.win
 DOMAIN-SUFFIX,dogrouter.ai
@@ -332,7 +330,6 @@ DOMAIN-SUFFIX,heilovehei.com
 DOMAIN-SUFFIX,hejuapi.com
 DOMAIN-SUFFIX,helicone.ai
 DOMAIN-SUFFIX,helpcoder.cc
-DOMAIN-SUFFIX,heyroute.ai
 DOMAIN-SUFFIX,hezubus.cc
 DOMAIN-SUFFIX,hi-code.cc
 DOMAIN-SUFFIX,hiapi.ai
@@ -431,7 +428,6 @@ DOMAIN-SUFFIX,matchfit.top
 DOMAIN-SUFFIX,maya.today
 DOMAIN-SUFFIX,maynor1024.live
 DOMAIN-SUFFIX,mazal.lol
-DOMAIN-SUFFIX,mcgrox.top
 DOMAIN-SUFFIX,meai.cloud
 DOMAIN-SUFFIX,megallm.io
 DOMAIN-SUFFIX,megvii.com
@@ -535,7 +531,6 @@ DOMAIN-SUFFIX,paintbot.top
 DOMAIN-SUFFIX,pandasrouter.com
 DOMAIN-SUFFIX,passion8.cc
 DOMAIN-SUFFIX,pateway.ai
-DOMAIN-SUFFIX,pikaqiu.shop
 DOMAIN-SUFFIX,pinecone.io
 DOMAIN-SUFFIX,pingcode.ai
 DOMAIN-SUFFIX,pipellm.ai
@@ -663,7 +658,6 @@ DOMAIN-SUFFIX,tokensos.net
 DOMAIN-SUFFIX,toklab.ai
 DOMAIN-SUFFIX,tokone.ai
 DOMAIN-SUFFIX,tomchat.fun
-DOMAIN-SUFFIX,tongapi.com
 DOMAIN-SUFFIX,tongyuye.com
 DOMAIN-SUFFIX,totokens.cc
 DOMAIN-SUFFIX,traxnode.com
