@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 精选高频第三方 AI API 中转分流规则 (AIProxy_Lite.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-10 08:44:42
-# 包含域名: 827 个高频/多源收录中转站根域名
+# 更新时间: 2026-12-11 10:00:21
+# 包含域名: 830 个高频/多源收录中转站根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -117,6 +117,7 @@ payload:
   - DOMAIN-SUFFIX,apiniuma.com
   - DOMAIN-SUFFIX,apinoma.com
   - DOMAIN-SUFFIX,apiporter.com
+  - DOMAIN-SUFFIX,apirouter.ai
   - DOMAIN-SUFFIX,apirove.com
   - DOMAIN-SUFFIX,apispace.top
   - DOMAIN-SUFFIX,apito.ai
@@ -406,17 +407,17 @@ payload:
   - DOMAIN-SUFFIX,kuafushe.cc
   - DOMAIN-SUFFIX,kuaiapi.net
   - DOMAIN-SUFFIX,kuaipao.pro
+  - DOMAIN-SUFFIX,kunavo.com
   - DOMAIN-SUFFIX,kunkun666.com
   - DOMAIN-SUFFIX,kunlun.com
   - DOMAIN-SUFFIX,l7shop.xyz
   - DOMAIN-SUFFIX,lanbuff.app
-  - DOMAIN-SUFFIX,laneai.dev
   - DOMAIN-SUFFIX,lantapi.top
   - DOMAIN-SUFFIX,laomiaoai.com
   - DOMAIN-SUFFIX,laozhang.ai
   - DOMAIN-SUFFIX,latentide.com
   - DOMAIN-SUFFIX,latix.ai
-  - DOMAIN-SUFFIX,layso.ai
+  - DOMAIN-SUFFIX,laysoai.com
   - DOMAIN-SUFFIX,learn-ai.top
   - DOMAIN-SUFFIX,lemoncloudai.com
   - DOMAIN-SUFFIX,levogat.com
@@ -638,6 +639,7 @@ payload:
   - DOMAIN-SUFFIX,slomerex.xyz
   - DOMAIN-SUFFIX,smart-agi.com
   - DOMAIN-SUFFIX,snowinter.top
+  - DOMAIN-SUFFIX,so1oist.link
   - DOMAIN-SUFFIX,soleapi.com
   - DOMAIN-SUFFIX,songbey.com
   - DOMAIN-SUFFIX,soruxgpt.com
@@ -788,6 +790,7 @@ payload:
   - DOMAIN-SUFFIX,yes.vg
   - DOMAIN-SUFFIX,yetoken.vip
   - DOMAIN-SUFFIX,yfcym.top
+  - DOMAIN-SUFFIX,yhlxj.ai
   - DOMAIN-SUFFIX,yibuapi.com
   - DOMAIN-SUFFIX,yiluapi.top
   - DOMAIN-SUFFIX,yimingtalk.online
