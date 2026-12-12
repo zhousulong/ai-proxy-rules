@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-11 10:00:21
-# 包含域名: 1454 个独立中转服务商根域名
+# 更新时间: 2026-12-12 10:26:45
+# 包含域名: 1456 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -39,7 +39,6 @@ payload:
   - DOMAIN-SUFFIX,2dou.net
   - DOMAIN-SUFFIX,2slk.com
   - DOMAIN-SUFFIX,302.ai
-  - DOMAIN-SUFFIX,302ai.com
   - DOMAIN-SUFFIX,34ku.com
   - DOMAIN-SUFFIX,36niu.com
   - DOMAIN-SUFFIX,3dpclub.com
@@ -66,7 +65,6 @@ payload:
   - DOMAIN-SUFFIX,8stoken.com
   - DOMAIN-SUFFIX,8xh.pro
   - DOMAIN-SUFFIX,8yes.cc
-  - DOMAIN-SUFFIX,9527.codes
   - DOMAIN-SUFFIX,9527code.com
   - DOMAIN-SUFFIX,97api.com
   - DOMAIN-SUFFIX,98742xx.online
@@ -522,6 +520,7 @@ payload:
   - DOMAIN-SUFFIX,fnuu.net
   - DOMAIN-SUFFIX,folkbench.com
   - DOMAIN-SUFFIX,foropencode.com
+  - DOMAIN-SUFFIX,foxrouter.org
   - DOMAIN-SUFFIX,freemodel.dev
   - DOMAIN-SUFFIX,fuckyou.one
   - DOMAIN-SUFFIX,fuelapi.top
@@ -586,6 +585,7 @@ payload:
   - DOMAIN-SUFFIX,guaihub.com
   - DOMAIN-SUFFIX,guaiyun.cc
   - DOMAIN-SUFFIX,guantian.vip
+  - DOMAIN-SUFFIX,gueai.com
   - DOMAIN-SUFFIX,guoneiapi.com
   - DOMAIN-SUFFIX,guyscode.com
   - DOMAIN-SUFFIX,gxaimm.com
@@ -731,6 +731,7 @@ payload:
   - DOMAIN-SUFFIX,l7shop.xyz
   - DOMAIN-SUFFIX,lanbuff.app
   - DOMAIN-SUFFIX,lancerouter.ai
+  - DOMAIN-SUFFIX,laneai.dev
   - DOMAIN-SUFFIX,langziapi.online
   - DOMAIN-SUFFIX,lantapi.top
   - DOMAIN-SUFFIX,lanxiu.cc
@@ -804,6 +805,7 @@ payload:
   - DOMAIN-SUFFIX,martllm.com
   - DOMAIN-SUFFIX,matchfit.top
   - DOMAIN-SUFFIX,mathmodel.tech
+  - DOMAIN-SUFFIX,matrcode.com
   - DOMAIN-SUFFIX,maxtopai.cc
   - DOMAIN-SUFFIX,maya.today
   - DOMAIN-SUFFIX,maynor1024.live
@@ -1053,6 +1055,7 @@ payload:
   - DOMAIN-SUFFIX,qzz.io
   - DOMAIN-SUFFIX,r8api.com
   - DOMAIN-SUFFIX,rainbowgate.top
+  - DOMAIN-SUFFIX,ramofio.com
   - DOMAIN-SUFFIX,raozheng.top
   - DOMAIN-SUFFIX,rapi.asia
   - DOMAIN-SUFFIX,rayinai.com
@@ -1462,7 +1465,6 @@ payload:
   - DOMAIN-SUFFIX,zicc.cc
   - DOMAIN-SUFFIX,zipflow.xyz
   - DOMAIN-SUFFIX,zivv.pro
-  - DOMAIN-SUFFIX,zjapi.com
   - DOMAIN-SUFFIX,zlapi.vip
   - DOMAIN-SUFFIX,zuesai.xyz
   - DOMAIN-SUFFIX,zwenooo.link
