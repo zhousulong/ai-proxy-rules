@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-16 09:08:09
-# 包含域名: 1469 个独立中转服务商根域名
+# 更新时间: 2026-12-17 01:18:49
+# 包含域名: 1467 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -115,7 +115,6 @@ payload:
   - DOMAIN-SUFFIX,aicso.top
   - DOMAIN-SUFFIX,aider.chat
   - DOMAIN-SUFFIX,aidjapi.top
-  - DOMAIN-SUFFIX,aieania.tech
   - DOMAIN-SUFFIX,aierxin.cc
   - DOMAIN-SUFFIX,aifamily.vip
   - DOMAIN-SUFFIX,aifast.club
@@ -201,7 +200,6 @@ payload:
   - DOMAIN-SUFFIX,apib.ai
   - DOMAIN-SUFFIX,apibasis.com
   - DOMAIN-SUFFIX,apibest.ai
-  - DOMAIN-SUFFIX,apichatgpt.top
   - DOMAIN-SUFFIX,apiclaude.cc
   - DOMAIN-SUFFIX,apiclaw.biz
   - DOMAIN-SUFFIX,apicompare.best
@@ -381,7 +379,6 @@ payload:
   - DOMAIN-SUFFIX,cocodot.co
   - DOMAIN-SUFFIX,code-relay.com
   - DOMAIN-SUFFIX,code0.ai
-  - DOMAIN-SUFFIX,codeagent.cloud
   - DOMAIN-SUFFIX,codebyai.net
   - DOMAIN-SUFFIX,codechn.com
   - DOMAIN-SUFFIX,codecloud.dev
@@ -785,6 +782,7 @@ payload:
   - DOMAIN-SUFFIX,lmuai.ai
   - DOMAIN-SUFFIX,loft.games
   - DOMAIN-SUFFIX,longjinapi.com
+  - DOMAIN-SUFFIX,longluxxx.asia
   - DOMAIN-SUFFIX,loptu.net
   - DOMAIN-SUFFIX,lqapi.xyz
   - DOMAIN-SUFFIX,lt-api.site
