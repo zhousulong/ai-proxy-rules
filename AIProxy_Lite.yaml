@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 精选高频第三方 AI API 中转分流规则 (AIProxy_Lite.yaml - Clash 纯海外/免翻分流版)
-# 更新时间: 2026-12-20 23:04:49
-# 包含域名: 893 个高频/多源收录中转站根域名
+# 更新时间: 2026-12-22 01:59:51
+# 包含域名: 899 个高频/多源收录中转站根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Clash / Clash Meta (Mihomo) / Clash Verge / Stash 等
 # 配置方式: rule-providers (behavior: classical)
@@ -184,6 +184,7 @@ payload:
   - DOMAIN-SUFFIX,caomei-api.com
   - DOMAIN-SUFFIX,catcatcode.com
   - DOMAIN-SUFFIX,catrouter.io
+  - DOMAIN-SUFFIX,cavoti.com
   - DOMAIN-SUFFIX,cc.cd
   - DOMAIN-SUFFIX,ccgoai.club
   - DOMAIN-SUFFIX,ccode.dev
@@ -290,6 +291,7 @@ payload:
   - DOMAIN-SUFFIX,dzzi.ai
   - DOMAIN-SUFFIX,eastrouter.com
   - DOMAIN-SUFFIX,easy-token.com
+  - DOMAIN-SUFFIX,eazydata.org
   - DOMAIN-SUFFIX,eggapi.ai
   - DOMAIN-SUFFIX,eidopix.com
   - DOMAIN-SUFFIX,ekti.cc
@@ -548,6 +550,7 @@ payload:
   - DOMAIN-SUFFIX,nimblecut.com
   - DOMAIN-SUFFIX,nio.gs
   - DOMAIN-SUFFIX,nisakaapi.online
+  - DOMAIN-SUFFIX,njdcn.com
   - DOMAIN-SUFFIX,nmyh.cc
   - DOMAIN-SUFFIX,nodapi.com
   - DOMAIN-SUFFIX,nonelinear.com
@@ -641,6 +644,7 @@ payload:
   - DOMAIN-SUFFIX,relaycat.best
   - DOMAIN-SUFFIX,relaydance.com
   - DOMAIN-SUFFIX,relayfor.xyz
+  - DOMAIN-SUFFIX,relaytk.com
   - DOMAIN-SUFFIX,requesty.ai
   - DOMAIN-SUFFIX,right.codes
   - DOMAIN-SUFFIX,rightapi.io
@@ -698,6 +702,7 @@ payload:
   - DOMAIN-SUFFIX,sssaiapi.com
   - DOMAIN-SUFFIX,star-mc.top
   - DOMAIN-SUFFIX,su8.codes
+  - DOMAIN-SUFFIX,suanjiayun.com
   - DOMAIN-SUFFIX,suanniao.shop
   - DOMAIN-SUFFIX,suanzhou.top
   - DOMAIN-SUFFIX,subrouter.ai
@@ -778,7 +783,6 @@ payload:
   - DOMAIN-SUFFIX,venlacy.com
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,vibeloop.cc
-  - DOMAIN-SUFFIX,vidr.si
   - DOMAIN-SUFFIX,vooqi.xyz
   - DOMAIN-SUFFIX,voxbooster.com
   - DOMAIN-SUFFIX,vsoui.com
@@ -794,6 +798,7 @@ payload:
   - DOMAIN-SUFFIX,weelinking.com
   - DOMAIN-SUFFIX,weipangai.com
   - DOMAIN-SUFFIX,weiwan.me
+  - DOMAIN-SUFFIX,wenjian.win
   - DOMAIN-SUFFIX,wenmodel.com
   - DOMAIN-SUFFIX,whenreset.app
   - DOMAIN-SUFFIX,whitewhale.chat
@@ -863,11 +868,12 @@ payload:
   - DOMAIN-SUFFIX,yostoken.top
   - DOMAIN-SUFFIX,youkies.space
   - DOMAIN-SUFFIX,yqiai.ai
+  - DOMAIN-SUFFIX,yuantouapi.com
   - DOMAIN-SUFFIX,yuegle.com
+  - DOMAIN-SUFFIX,yueyu.blog
   - DOMAIN-SUFFIX,yuhe.win
   - DOMAIN-SUFFIX,yuluocloud.com
   - DOMAIN-SUFFIX,yun1988.shop
-  - DOMAIN-SUFFIX,yunai.link
   - DOMAIN-SUFFIX,yunbay.xyz
   - DOMAIN-SUFFIX,yundu.lol
   - DOMAIN-SUFFIX,yunfei.best

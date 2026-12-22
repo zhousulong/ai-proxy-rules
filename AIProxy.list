@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.list - 纯海外/免翻分流版)
-# 更新时间: 2026-12-20 23:04:49
-# 包含域名: 1517 个独立中转服务商根域名
+# 更新时间: 2026-12-22 01:59:51
+# 包含域名: 1523 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Loon / Surge / Shadowrocket / Clash 等
 # 数据来源聚合:
@@ -495,10 +495,12 @@ DOMAIN-SUFFIX,dxlingxiapi.top
 DOMAIN-SUFFIX,dzzi.ai
 DOMAIN-SUFFIX,dzzi.org
 DOMAIN-SUFFIX,eastrouter.com
+DOMAIN-SUFFIX,eastx.ai
 DOMAIN-SUFFIX,easy-token.com
 DOMAIN-SUFFIX,easyai.host
 DOMAIN-SUFFIX,easyart.cc
 DOMAIN-SUFFIX,easyrouter.io
+DOMAIN-SUFFIX,eazydata.org
 DOMAIN-SUFFIX,edu9.us
 DOMAIN-SUFFIX,eggapi.ai
 DOMAIN-SUFFIX,eido.top
@@ -942,6 +944,7 @@ DOMAIN-SUFFIX,nionio2026.xyz
 DOMAIN-SUFFIX,nisakaapi.online
 DOMAIN-SUFFIX,nitrorouter.com
 DOMAIN-SUFFIX,nixapi.com
+DOMAIN-SUFFIX,njdcn.com
 DOMAIN-SUFFIX,nloli.xyz
 DOMAIN-SUFFIX,nmyh.cc
 DOMAIN-SUFFIX,nodapi.com
@@ -1104,6 +1107,7 @@ DOMAIN-SUFFIX,relaydance.com
 DOMAIN-SUFFIX,relayfor.xyz
 DOMAIN-SUFFIX,relaynest.top
 DOMAIN-SUFFIX,relayrax.com
+DOMAIN-SUFFIX,relaytk.com
 DOMAIN-SUFFIX,requesty.ai
 DOMAIN-SUFFIX,right.codes
 DOMAIN-SUFFIX,rightapi.io
@@ -1189,6 +1193,7 @@ DOMAIN-SUFFIX,startapi.top
 DOMAIN-SUFFIX,storeapi.one
 DOMAIN-SUFFIX,straitapi.com
 DOMAIN-SUFFIX,su8.codes
+DOMAIN-SUFFIX,suanjiayun.com
 DOMAIN-SUFFIX,suanlitaikong.com
 DOMAIN-SUFFIX,suanniao.shop
 DOMAIN-SUFFIX,suanzhou.top
@@ -1328,7 +1333,6 @@ DOMAIN-SUFFIX,venlacy.com
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vibelearning.top
 DOMAIN-SUFFIX,vibeloop.cc
-DOMAIN-SUFFIX,vidr.si
 DOMAIN-SUFFIX,vilao.ai
 DOMAIN-SUFFIX,visnext.ai
 DOMAIN-SUFFIX,viviai.cc
@@ -1356,6 +1360,7 @@ DOMAIN-SUFFIX,weijiekk.xyz
 DOMAIN-SUFFIX,weipangai.com
 DOMAIN-SUFFIX,weiwan.me
 DOMAIN-SUFFIX,wellapi.ai
+DOMAIN-SUFFIX,wenjian.win
 DOMAIN-SUFFIX,wenmodel.com
 DOMAIN-SUFFIX,whatai.cc
 DOMAIN-SUFFIX,whenreset.app
@@ -1474,6 +1479,7 @@ DOMAIN-SUFFIX,yuanqiaoyun.com
 DOMAIN-SUFFIX,yuantouapi.com
 DOMAIN-SUFFIX,yuboar.com
 DOMAIN-SUFFIX,yuegle.com
+DOMAIN-SUFFIX,yueyu.blog
 DOMAIN-SUFFIX,yuhe.win
 DOMAIN-SUFFIX,yujianwudi.top
 DOMAIN-SUFFIX,yuli.host
