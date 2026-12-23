@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 第三方 AI API 中转与代理分流规则 (AIProxy.list - 纯海外/免翻分流版)
-# 更新时间: 2026-12-22 01:59:51
-# 包含域名: 1523 个独立中转服务商根域名
+# 更新时间: 2026-12-23 00:11:31
+# 包含域名: 1527 个独立中转服务商根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Loon / Surge / Shadowrocket / Clash 等
 # 数据来源聚合:
@@ -78,7 +78,6 @@ DOMAIN-SUFFIX,999code.xyz
 DOMAIN-SUFFIX,9m8m.com
 DOMAIN-SUFFIX,a2agent.me
 DOMAIN-SUFFIX,a6api.com
-DOMAIN-SUFFIX,a6api.vip
 DOMAIN-SUFFIX,aabao.ai
 DOMAIN-SUFFIX,aabao.top
 DOMAIN-SUFFIX,agentgate.cc
@@ -102,7 +101,6 @@ DOMAIN-SUFFIX,aiapihub.site
 DOMAIN-SUFFIX,aiapipk.com
 DOMAIN-SUFFIX,aiberm.com
 DOMAIN-SUFFIX,aiboys.xyz
-DOMAIN-SUFFIX,aicca.cc
 DOMAIN-SUFFIX,aicentos.com
 DOMAIN-SUFFIX,aicode.us.com
 DOMAIN-SUFFIX,aicodemirror.com
@@ -306,6 +304,7 @@ DOMAIN-SUFFIX,callapi.top
 DOMAIN-SUFFIX,callxyq.xyz
 DOMAIN-SUFFIX,camel-hub.com
 DOMAIN-SUFFIX,caomei-api.com
+DOMAIN-SUFFIX,caspianzhou.com
 DOMAIN-SUFFIX,catcatcode.com
 DOMAIN-SUFFIX,catrouter.io
 DOMAIN-SUFFIX,catrouter.net
@@ -430,6 +429,7 @@ DOMAIN-SUFFIX,cscxigua.com
 DOMAIN-SUFFIX,cubence.com
 DOMAIN-SUFFIX,cursor-ide.com
 DOMAIN-SUFFIX,cwapi.vip
+DOMAIN-SUFFIX,da0.top
 DOMAIN-SUFFIX,daiapi.com
 DOMAIN-SUFFIX,daidaididi.top
 DOMAIN-SUFFIX,dancehorse.ai
@@ -507,6 +507,7 @@ DOMAIN-SUFFIX,eido.top
 DOMAIN-SUFFIX,eidopix.com
 DOMAIN-SUFFIX,ekan8.com
 DOMAIN-SUFFIX,ekti.cc
+DOMAIN-SUFFIX,emooo.cc
 DOMAIN-SUFFIX,enconvo.com
 DOMAIN-SUFFIX,ephone.ai
 DOMAIN-SUFFIX,ergouzi.life
@@ -605,7 +606,6 @@ DOMAIN-SUFFIX,grooroute.com
 DOMAIN-SUFFIX,grooroute.pro
 DOMAIN-SUFFIX,growupapi.ltd
 DOMAIN-SUFFIX,guaihub.com
-DOMAIN-SUFFIX,guaiyun.cc
 DOMAIN-SUFFIX,guantian.vip
 DOMAIN-SUFFIX,gueai.com
 DOMAIN-SUFFIX,gungunapi.me
@@ -676,6 +676,7 @@ DOMAIN-SUFFIX,icodeeasy.ai
 DOMAIN-SUFFIX,icodeeasy.cc
 DOMAIN-SUFFIX,ifopen.ai
 DOMAIN-SUFFIX,iisbo.com
+DOMAIN-SUFFIX,ikun.love
 DOMAIN-SUFFIX,ikuncode.cc
 DOMAIN-SUFFIX,imgapi.vip
 DOMAIN-SUFFIX,imixai.xyz
@@ -820,6 +821,7 @@ DOMAIN-SUFFIX,luckydomi.com
 DOMAIN-SUFFIX,lukyface.com
 DOMAIN-SUFFIX,lulucoding.com
 DOMAIN-SUFFIX,lumdatech.com
+DOMAIN-SUFFIX,lwylink.xyz
 DOMAIN-SUFFIX,lxooxlai.com
 DOMAIN-SUFFIX,lyapunov-vector.com
 DOMAIN-SUFFIX,lztoken.top
@@ -908,6 +910,7 @@ DOMAIN-SUFFIX,mxzzz.xyz
 DOMAIN-SUFFIX,myapi-ai.com
 DOMAIN-SUFFIX,myflowerai.cc
 DOMAIN-SUFFIX,myopenai.cc
+DOMAIN-SUFFIX,mytk.lol
 DOMAIN-SUFFIX,mzhcloud.com
 DOMAIN-SUFFIX,mziapi.com
 DOMAIN-SUFFIX,mzlone.top
@@ -924,7 +927,6 @@ DOMAIN-SUFFIX,nebius.com
 DOMAIN-SUFFIX,nekoapi.com
 DOMAIN-SUFFIX,nervgate.com
 DOMAIN-SUFFIX,new.bi
-DOMAIN-SUFFIX,newcli.com
 DOMAIN-SUFFIX,newrouters.com
 DOMAIN-SUFFIX,nexahub.one
 DOMAIN-SUFFIX,nexarelay.com
@@ -1036,7 +1038,7 @@ DOMAIN-SUFFIX,pateway.ai
 DOMAIN-SUFFIX,pdhlzy.com
 DOMAIN-SUFFIX,pezayo.com
 DOMAIN-SUFFIX,pickleportapi.com
-DOMAIN-SUFFIX,pie-xian.com
+DOMAIN-SUFFIX,picode.ai
 DOMAIN-SUFFIX,pikaqiu.shop
 DOMAIN-SUFFIX,pincc.ai
 DOMAIN-SUFFIX,pinecone.io
@@ -1333,6 +1335,7 @@ DOMAIN-SUFFIX,venlacy.com
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vibelearning.top
 DOMAIN-SUFFIX,vibeloop.cc
+DOMAIN-SUFFIX,vidr.si
 DOMAIN-SUFFIX,vilao.ai
 DOMAIN-SUFFIX,visnext.ai
 DOMAIN-SUFFIX,viviai.cc
@@ -1437,6 +1440,7 @@ DOMAIN-SUFFIX,xn--15q04w3tg4kio0a.com
 DOMAIN-SUFFIX,xn--ai-xg4e312c.com
 DOMAIN-SUFFIX,xn--vduyey89e.com
 DOMAIN-SUFFIX,xnn.lol
+DOMAIN-SUFFIX,xraynvns.com
 DOMAIN-SUFFIX,xrok.dev
 DOMAIN-SUFFIX,xty.app
 DOMAIN-SUFFIX,xuanshuapi.com
