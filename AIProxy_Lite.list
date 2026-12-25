@@ -1,7 +1,7 @@
 # ==================================================================
 # 规则名称: 精选高频第三方 AI API 中转分流规则 (AIProxy_Lite.list - 纯海外/免翻分流版)
-# 更新时间: 2026-12-24 23:55:49
-# 包含域名: 835 个高频/多源收录中转站根域名
+# 更新时间: 2026-12-25 23:43:30
+# 包含域名: 930 个高频/多源收录中转站根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Loon / Surge / Shadowrocket / Clash 等
 # ==================================================================
@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,131518.xyz
 DOMAIN-SUFFIX,147ai.com
 DOMAIN-SUFFIX,1zheai.com
 DOMAIN-SUFFIX,200395.xyz
+DOMAIN-SUFFIX,208314.xyz
 DOMAIN-SUFFIX,27api.com
 DOMAIN-SUFFIX,2dou.net
 DOMAIN-SUFFIX,302.ai
@@ -33,6 +34,7 @@ DOMAIN-SUFFIX,77625.xyz
 DOMAIN-SUFFIX,78code.cc
 DOMAIN-SUFFIX,790053500.com
 DOMAIN-SUFFIX,7maoo.com
+DOMAIN-SUFFIX,88996.cloud
 DOMAIN-SUFFIX,8xh.pro
 DOMAIN-SUFFIX,9527code.com
 DOMAIN-SUFFIX,97api.com
@@ -41,13 +43,18 @@ DOMAIN-SUFFIX,988665.xyz
 DOMAIN-SUFFIX,999554.xyz
 DOMAIN-SUFFIX,9m8m.com
 DOMAIN-SUFFIX,a6api.com
+DOMAIN-SUFFIX,aabao.ai
+DOMAIN-SUFFIX,agentapi.one
 DOMAIN-SUFFIX,agentgate.cc
 DOMAIN-SUFFIX,agentrouter.org
+DOMAIN-SUFFIX,ai-router.dev
 DOMAIN-SUFFIX,ai-yyds.com
 DOMAIN-SUFFIX,ai2059.com
 DOMAIN-SUFFIX,ai8.my
 DOMAIN-SUFFIX,ai98pro.xyz
+DOMAIN-SUFFIX,aiapi-pro.com
 DOMAIN-SUFFIX,aiapi.world
+DOMAIN-SUFFIX,aiapihub.site
 DOMAIN-SUFFIX,aiapipk.com
 DOMAIN-SUFFIX,aiberm.com
 DOMAIN-SUFFIX,aiboys.xyz
@@ -78,6 +85,7 @@ DOMAIN-SUFFIX,aiprimetech.io
 DOMAIN-SUFFIX,aisa.one
 DOMAIN-SUFFIX,aisafa.xyz
 DOMAIN-SUFFIX,aishenji.ai
+DOMAIN-SUFFIX,aispeech.com
 DOMAIN-SUFFIX,aisz.mom
 DOMAIN-SUFFIX,aiwmh.com
 DOMAIN-SUFFIX,aixia.tech
@@ -97,7 +105,6 @@ DOMAIN-SUFFIX,anyrouter.dev
 DOMAIN-SUFFIX,anyrouter.top
 DOMAIN-SUFFIX,api-route.com
 DOMAIN-SUFFIX,api-top.com
-DOMAIN-SUFFIX,api-yili.top
 DOMAIN-SUFFIX,api.airforce
 DOMAIN-SUFFIX,api.foo
 DOMAIN-SUFFIX,api2d.com
@@ -116,27 +123,37 @@ DOMAIN-SUFFIX,apinebula.ai
 DOMAIN-SUFFIX,apiniuma.com
 DOMAIN-SUFFIX,apinoma.com
 DOMAIN-SUFFIX,apiporter.com
+DOMAIN-SUFFIX,apiqq.top
 DOMAIN-SUFFIX,apirouter.ai
 DOMAIN-SUFFIX,apirove.com
 DOMAIN-SUFFIX,apispace.top
 DOMAIN-SUFFIX,apito.ai
+DOMAIN-SUFFIX,apitokens.market
 DOMAIN-SUFFIX,apiyi.com
 DOMAIN-SUFFIX,arilo.id
 DOMAIN-SUFFIX,aruhub.com
 DOMAIN-SUFFIX,arxiv.org
+DOMAIN-SUFFIX,astrapro.shop
+DOMAIN-SUFFIX,atlascloud.ai
+DOMAIN-SUFFIX,augmunt.com
 DOMAIN-SUFFIX,autorouter.top
 DOMAIN-SUFFIX,aveeai.xyz
+DOMAIN-SUFFIX,b.ai
 DOMAIN-SUFFIX,bailili.top
+DOMAIN-SUFFIX,banana.dev
 DOMAIN-SUFFIX,bartai.me
 DOMAIN-SUFFIX,baseten.co
 DOMAIN-SUFFIX,bayunzi.shop
 DOMAIN-SUFFIX,bblabu.ai
 DOMAIN-SUFFIX,bbww.top
 DOMAIN-SUFFIX,bearlab.ai
+DOMAIN-SUFFIX,beeaicloud.com
 DOMAIN-SUFFIX,beiluoxi.xyz
 DOMAIN-SUFFIX,bestapirelay.com
 DOMAIN-SUFFIX,bestswifter.com
+DOMAIN-SUFFIX,bestvirtualgoods.com
 DOMAIN-SUFFIX,better-gate.com
+DOMAIN-SUFFIX,bettertoken.ai
 DOMAIN-SUFFIX,beyondcone.top
 DOMAIN-SUFFIX,bianxie.ai
 DOMAIN-SUFFIX,bianxieai.com
@@ -154,6 +171,7 @@ DOMAIN-SUFFIX,boxying.com
 DOMAIN-SUFFIX,brocod.ing
 DOMAIN-SUFFIX,buddybackend.cloud
 DOMAIN-SUFFIX,budgetai.cc
+DOMAIN-SUFFIX,bullmodel.com
 DOMAIN-SUFFIX,burncloud.com
 DOMAIN-SUFFIX,bushaoxin.ai
 DOMAIN-SUFFIX,buzzai.cc
@@ -174,14 +192,17 @@ DOMAIN-SUFFIX,ccode.dev
 DOMAIN-SUFFIX,ccsub.net
 DOMAIN-SUFFIX,cctq.ai
 DOMAIN-SUFFIX,ccwu.cc
+DOMAIN-SUFFIX,cczz2.xyz
 DOMAIN-SUFFIX,cdnai.org
 DOMAIN-SUFFIX,changjie395.shop
 DOMAIN-SUFFIX,chaozhiyuanai.com
+DOMAIN-SUFFIX,chaselux.com
 DOMAIN-SUFFIX,chatnewai.com
 DOMAIN-SUFFIX,cheapbuddy.cc
 DOMAIN-SUFFIX,chengxuji.space
 DOMAIN-SUFFIX,chenhijsdjklasdjkapsojdoa.asia
 DOMAIN-SUFFIX,cherryin.net
+DOMAIN-SUFFIX,china-ai-arbitrage.xyz
 DOMAIN-SUFFIX,chrouter.com
 DOMAIN-SUFFIX,chu-api.top
 DOMAIN-SUFFIX,chutes.ai
@@ -201,20 +222,24 @@ DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cloudroute.si
 DOMAIN-SUFFIX,cocoapi.top
 DOMAIN-SUFFIX,cocodot.co
-DOMAIN-SUFFIX,code-relay.com
 DOMAIN-SUFFIX,code0.ai
 DOMAIN-SUFFIX,codebyai.net
+DOMAIN-SUFFIX,codecloud.dev
 DOMAIN-SUFFIX,codeduo.ai
 DOMAIN-SUFFIX,codeilab.com
 DOMAIN-SUFFIX,codekey.ai
+DOMAIN-SUFFIX,codeplus.ai
 DOMAIN-SUFFIX,coderplan.ai
+DOMAIN-SUFFIX,codesharp.dev
 DOMAIN-SUFFIX,codesome.ai
 DOMAIN-SUFFIX,codex2api.com
 DOMAIN-SUFFIX,codex789.com
 DOMAIN-SUFFIX,codexapis.com
 DOMAIN-SUFFIX,codexhot.com
+DOMAIN-SUFFIX,codexhub.ai
 DOMAIN-SUFFIX,codimixa.com
 DOMAIN-SUFFIX,codingrouter.ai
+DOMAIN-SUFFIX,cohere.ai
 DOMAIN-SUFFIX,compute.cheap
 DOMAIN-SUFFIX,comum.top
 DOMAIN-SUFFIX,congmingai.com
@@ -246,6 +271,7 @@ DOMAIN-SUFFIX,deepseek.ai
 DOMAIN-SUFFIX,dgbmc.top
 DOMAIN-SUFFIX,diegeai.com
 DOMAIN-SUFFIX,digitalcats.cc
+DOMAIN-SUFFIX,digitalocean.com
 DOMAIN-SUFFIX,dmapi.ai
 DOMAIN-SUFFIX,dmxapi.com
 DOMAIN-SUFFIX,dodocode.top
@@ -258,8 +284,10 @@ DOMAIN-SUFFIX,dragon3api.com
 DOMAIN-SUFFIX,dragoncode.codes
 DOMAIN-SUFFIX,dragtokens.com
 DOMAIN-SUFFIX,dream-soul.com
+DOMAIN-SUFFIX,dshapi.icu
 DOMAIN-SUFFIX,dtok.io
 DOMAIN-SUFFIX,dualseason.com
+DOMAIN-SUFFIX,duckcoding.com
 DOMAIN-SUFFIX,duckdns.org
 DOMAIN-SUFFIX,dunduntoken.com
 DOMAIN-SUFFIX,dxlingxiapi.top
@@ -301,6 +329,8 @@ DOMAIN-SUFFIX,fzw.ai
 DOMAIN-SUFFIX,gateai.cc
 DOMAIN-SUFFIX,gcmod.bond
 DOMAIN-SUFFIX,gcmod.online
+DOMAIN-SUFFIX,generalvision.com
+DOMAIN-SUFFIX,getapi.pro
 DOMAIN-SUFFIX,getezclaw.com
 DOMAIN-SUFFIX,getezo.com
 DOMAIN-SUFFIX,getgoapi.com
@@ -320,6 +350,7 @@ DOMAIN-SUFFIX,gpt-agent.cc
 DOMAIN-SUFFIX,gpt.ge
 DOMAIN-SUFFIX,gptapis.xyz
 DOMAIN-SUFFIX,gpteamservices.com
+DOMAIN-SUFFIX,gptgo.cc
 DOMAIN-SUFFIX,gptgod.cloud
 DOMAIN-SUFFIX,gptgod.online
 DOMAIN-SUFFIX,gptnb.ai
@@ -344,6 +375,8 @@ DOMAIN-SUFFIX,haryai.com
 DOMAIN-SUFFIX,havlor.org
 DOMAIN-SUFFIX,heilovehei.com
 DOMAIN-SUFFIX,hejuapi.com
+DOMAIN-SUFFIX,helicone.ai
+DOMAIN-SUFFIX,hezu.ink
 DOMAIN-SUFFIX,hezubus.cc
 DOMAIN-SUFFIX,hi-code.cc
 DOMAIN-SUFFIX,hiapi.ai
@@ -360,6 +393,7 @@ DOMAIN-SUFFIX,huan666.de
 DOMAIN-SUFFIX,huanapi.com
 DOMAIN-SUFFIX,huanhaiai.com
 DOMAIN-SUFFIX,huanjing.cfd
+DOMAIN-SUFFIX,huanvel.com
 DOMAIN-SUFFIX,hubcodex.fun
 DOMAIN-SUFFIX,hubway.cc
 DOMAIN-SUFFIX,hyhawang.com
@@ -367,6 +401,8 @@ DOMAIN-SUFFIX,hyperapi.cc
 DOMAIN-SUFFIX,hyperbolic.ai
 DOMAIN-SUFFIX,hziai.cc
 DOMAIN-SUFFIX,hzlinkapi.si
+DOMAIN-SUFFIX,iagent.dev
+DOMAIN-SUFFIX,ibm.com
 DOMAIN-SUFFIX,icodeeasy.ai
 DOMAIN-SUFFIX,icodeeasy.cc
 DOMAIN-SUFFIX,ifopen.ai
@@ -377,12 +413,15 @@ DOMAIN-SUFFIX,impact-relay.com
 DOMAIN-SUFFIX,improvado.io
 DOMAIN-SUFFIX,infai.cc
 DOMAIN-SUFFIX,input.im
+DOMAIN-SUFFIX,intel.com
 DOMAIN-SUFFIX,j3gb.com
 DOMAIN-SUFFIX,jarbird.com
 DOMAIN-SUFFIX,jianzhile.vip
 DOMAIN-SUFFIX,jiekou.ai
 DOMAIN-SUFFIX,jiji.cc
+DOMAIN-SUFFIX,jina.ai
 DOMAIN-SUFFIX,jizhiapi.site
+DOMAIN-SUFFIX,jmax.cc
 DOMAIN-SUFFIX,jojocode.com
 DOMAIN-SUFFIX,jokers.pub
 DOMAIN-SUFFIX,juapi.net
@@ -401,10 +440,12 @@ DOMAIN-SUFFIX,kie.ai
 DOMAIN-SUFFIX,kimiseek.app
 DOMAIN-SUFFIX,kiosapi.com
 DOMAIN-SUFFIX,kisekiremi.moe
+DOMAIN-SUFFIX,kissapi.ai
 DOMAIN-SUFFIX,kivocat.com
 DOMAIN-SUFFIX,kkaiapi.com
 DOMAIN-SUFFIX,kksj.org
 DOMAIN-SUFFIX,klinch.app
+DOMAIN-SUFFIX,klinch.cloud
 DOMAIN-SUFFIX,kokomi-api.com
 DOMAIN-SUFFIX,krisphyn.cc
 DOMAIN-SUFFIX,kuafushe.cc
@@ -412,6 +453,8 @@ DOMAIN-SUFFIX,kuaiapi.net
 DOMAIN-SUFFIX,kuaipao.pro
 DOMAIN-SUFFIX,kunavo.com
 DOMAIN-SUFFIX,kunkun666.com
+DOMAIN-SUFFIX,kunlun.com
+DOMAIN-SUFFIX,l7shop.xyz
 DOMAIN-SUFFIX,lanbuff.app
 DOMAIN-SUFFIX,laneai.dev
 DOMAIN-SUFFIX,lantapi.top
@@ -422,6 +465,8 @@ DOMAIN-SUFFIX,latix.ai
 DOMAIN-SUFFIX,laysoai.com
 DOMAIN-SUFFIX,learn-ai.top
 DOMAIN-SUFFIX,lemoncloudai.com
+DOMAIN-SUFFIX,levogat.com
+DOMAIN-SUFFIX,licensebuttons.net
 DOMAIN-SUFFIX,lightcanvasai.com
 DOMAIN-SUFFIX,limiao.net
 DOMAIN-SUFFIX,linianai.com
@@ -443,6 +488,7 @@ DOMAIN-SUFFIX,luckydomi.com
 DOMAIN-SUFFIX,lukyface.com
 DOMAIN-SUFFIX,lulucoding.com
 DOMAIN-SUFFIX,lumdatech.com
+DOMAIN-SUFFIX,lumemodo.com
 DOMAIN-SUFFIX,lwylink.xyz
 DOMAIN-SUFFIX,lyapunov-vector.com
 DOMAIN-SUFFIX,magicai.click
@@ -452,13 +498,17 @@ DOMAIN-SUFFIX,martllm.com
 DOMAIN-SUFFIX,maya.today
 DOMAIN-SUFFIX,mazal.lol
 DOMAIN-SUFFIX,mcapple.top
+DOMAIN-SUFFIX,mcgrox.top
 DOMAIN-SUFFIX,mcii.cc
 DOMAIN-SUFFIX,meai.cloud
+DOMAIN-SUFFIX,megallm.io
+DOMAIN-SUFFIX,megvii.com
 DOMAIN-SUFFIX,meinianda.top
 DOMAIN-SUFFIX,meisgold.top
 DOMAIN-SUFFIX,menghuan.si
 DOMAIN-SUFFIX,meta-api.vip
 DOMAIN-SUFFIX,meta-stone.com
+DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,mgoole.com
 DOMAIN-SUFFIX,mhoo.cc
 DOMAIN-SUFFIX,micuapi.ai
@@ -466,10 +516,16 @@ DOMAIN-SUFFIX,middleman.asia
 DOMAIN-SUFFIX,mikuapi.org
 DOMAIN-SUFFIX,milorouter.com
 DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,mioflux.com
 DOMAIN-SUFFIX,mirgo.top
+DOMAIN-SUFFIX,mkeai.com
 DOMAIN-SUFFIX,mnapi.com
+DOMAIN-SUFFIX,modal.com
 DOMAIN-SUFFIX,model123.ai
+DOMAIN-SUFFIX,modelbenchmark.io
 DOMAIN-SUFFIX,modelflare.dev
+DOMAIN-SUFFIX,modelrush.ai
+DOMAIN-SUFFIX,modelsell.com
 DOMAIN-SUFFIX,moleapi.com
 DOMAIN-SUFFIX,molyeye.com
 DOMAIN-SUFFIX,momoai.asia
@@ -477,6 +533,7 @@ DOMAIN-SUFFIX,mowen.vip
 DOMAIN-SUFFIX,moxai.ai
 DOMAIN-SUFFIX,moxin.studio
 DOMAIN-SUFFIX,moyuu.cc
+DOMAIN-SUFFIX,mumuai.top
 DOMAIN-SUFFIX,muzeai.top
 DOMAIN-SUFFIX,mxwell.ai
 DOMAIN-SUFFIX,mxwq.net
@@ -490,6 +547,7 @@ DOMAIN-SUFFIX,mzlynk.top
 DOMAIN-SUFFIX,n1n.ai
 DOMAIN-SUFFIX,namax.ai
 DOMAIN-SUFFIX,nano-gpt.com
+DOMAIN-SUFFIX,nanobanana.com
 DOMAIN-SUFFIX,nassaapi.xyz
 DOMAIN-SUFFIX,nbility.ai
 DOMAIN-SUFFIX,nebius.com
@@ -502,6 +560,7 @@ DOMAIN-SUFFIX,nexotoken.net
 DOMAIN-SUFFIX,nexrel.top
 DOMAIN-SUFFIX,nextpro.top
 DOMAIN-SUFFIX,nexusone.chat
+DOMAIN-SUFFIX,nf.video
 DOMAIN-SUFFIX,niceai.dev
 DOMAIN-SUFFIX,nikoapi.xyz
 DOMAIN-SUFFIX,nimblecut.com
@@ -509,6 +568,7 @@ DOMAIN-SUFFIX,nio.gs
 DOMAIN-SUFFIX,nisakaapi.online
 DOMAIN-SUFFIX,njdcn.com
 DOMAIN-SUFFIX,nmyh.cc
+DOMAIN-SUFFIX,nodapi.com
 DOMAIN-SUFFIX,nonelinear.com
 DOMAIN-SUFFIX,novaferry.com
 DOMAIN-SUFFIX,novai.su
@@ -545,11 +605,14 @@ DOMAIN-SUFFIX,openmodel.ai
 DOMAIN-SUFFIX,openox.tech
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,opens.chat
+DOMAIN-SUFFIX,opensource.org
+DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,oranexa.top
 DOMAIN-SUFFIX,origincoder.com
 DOMAIN-SUFFIX,orkas.ai
 DOMAIN-SUFFIX,otokapi.com
 DOMAIN-SUFFIX,otterapi.top
+DOMAIN-SUFFIX,ourtoken.ai
 DOMAIN-SUFFIX,packyapi.ai
 DOMAIN-SUFFIX,packyapi.com
 DOMAIN-SUFFIX,pandasrouter.com
@@ -558,10 +621,12 @@ DOMAIN-SUFFIX,pateway.ai
 DOMAIN-SUFFIX,pickleportapi.com
 DOMAIN-SUFFIX,picode.ai
 DOMAIN-SUFFIX,pikaqiu.shop
+DOMAIN-SUFFIX,pinecone.io
 DOMAIN-SUFFIX,pingcode.ai
 DOMAIN-SUFFIX,pipellm.ai
 DOMAIN-SUFFIX,pipio.io
 DOMAIN-SUFFIX,piteai.com
+DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poixe.com
 DOMAIN-SUFFIX,poloai.top
 DOMAIN-SUFFIX,poloapi.com
@@ -573,6 +638,7 @@ DOMAIN-SUFFIX,proaiapi.tech
 DOMAIN-SUFFIX,puff.win
 DOMAIN-SUFFIX,pydaxing.com
 DOMAIN-SUFFIX,qcode.cc
+DOMAIN-SUFFIX,qdrant.tech
 DOMAIN-SUFFIX,qianxing.pro
 DOMAIN-SUFFIX,qicunshang.com
 DOMAIN-SUFFIX,qingliu666.com
@@ -583,6 +649,8 @@ DOMAIN-SUFFIX,qiuqiutoken.net
 DOMAIN-SUFFIX,qiyiguo.uk
 DOMAIN-SUFFIX,qqqrouter.ai
 DOMAIN-SUFFIX,qtgpt.top
+DOMAIN-SUFFIX,quanzil.com
+DOMAIN-SUFFIX,quicksilverpro.io
 DOMAIN-SUFFIX,qweapi.com
 DOMAIN-SUFFIX,qystart.top
 DOMAIN-SUFFIX,rainbowgate.top
@@ -593,6 +661,7 @@ DOMAIN-SUFFIX,rcouyi.com
 DOMAIN-SUFFIX,reapi.ai
 DOMAIN-SUFFIX,redapi.vip
 DOMAIN-SUFFIX,relaycat.best
+DOMAIN-SUFFIX,relaydance.com
 DOMAIN-SUFFIX,relayfor.xyz
 DOMAIN-SUFFIX,relaytk.com
 DOMAIN-SUFFIX,requesty.ai
@@ -603,14 +672,18 @@ DOMAIN-SUFFIX,rivora.cc
 DOMAIN-SUFFIX,rjj.cc
 DOMAIN-SUFFIX,rkapi.com
 DOMAIN-SUFFIX,rnapi.hair
+DOMAIN-SUFFIX,routemesh.ai
 DOMAIN-SUFFIX,routemux.com
 DOMAIN-SUFFIX,routercall.com
+DOMAIN-SUFFIX,routescope.ai
 DOMAIN-SUFFIX,rtoc.cc
 DOMAIN-SUFFIX,runapi.co
 DOMAIN-SUFFIX,runapi.host
 DOMAIN-SUFFIX,runapi.to
 DOMAIN-SUFFIX,ruoli.dev
 DOMAIN-SUFFIX,sailapi.top
+DOMAIN-SUFFIX,salesforce.com
+DOMAIN-SUFFIX,sandbase.ai
 DOMAIN-SUFFIX,savorheart.com
 DOMAIN-SUFFIX,sbbbbbbbbb.xyz
 DOMAIN-SUFFIX,sbgpt.site
@@ -621,6 +694,7 @@ DOMAIN-SUFFIX,sendapi.top
 DOMAIN-SUFFIX,sensoft.top
 DOMAIN-SUFFIX,shadowai.xyz
 DOMAIN-SUFFIX,shannonapi.xyz
+DOMAIN-SUFFIX,share-codex.top
 DOMAIN-SUFFIX,shenmeai.vip
 DOMAIN-SUFFIX,shenwenai.com
 DOMAIN-SUFFIX,shferry.com
@@ -634,6 +708,7 @@ DOMAIN-SUFFIX,sidrune.ai
 DOMAIN-SUFFIX,sillydream.top
 DOMAIN-SUFFIX,sixthsense-llm.com
 DOMAIN-SUFFIX,sky1818.com
+DOMAIN-SUFFIX,slack.com
 DOMAIN-SUFFIX,slomerex.xyz
 DOMAIN-SUFFIX,smart-agi.com
 DOMAIN-SUFFIX,snowinter.top
@@ -653,6 +728,7 @@ DOMAIN-SUFFIX,suanzhou.top
 DOMAIN-SUFFIX,subrouter.ai
 DOMAIN-SUFFIX,sudocode.chat
 DOMAIN-SUFFIX,sujinai.com
+DOMAIN-SUFFIX,sulianai.com
 DOMAIN-SUFFIX,superai.sbs
 DOMAIN-SUFFIX,superapi.buzz
 DOMAIN-SUFFIX,supercodes.vip
@@ -661,6 +737,9 @@ DOMAIN-SUFFIX,switchbase.vip
 DOMAIN-SUFFIX,synterolink.com
 DOMAIN-SUFFIX,t7api.com
 DOMAIN-SUFFIX,taffy.today
+DOMAIN-SUFFIX,taomu.xyz
+DOMAIN-SUFFIX,tapixai.com
+DOMAIN-SUFFIX,tbench.ai
 DOMAIN-SUFFIX,teamorouter.com
 DOMAIN-SUFFIX,teapotrouter.com
 DOMAIN-SUFFIX,telangpuapi.com
@@ -668,21 +747,28 @@ DOMAIN-SUFFIX,thinkweft.com
 DOMAIN-SUFFIX,thqllm.com
 DOMAIN-SUFFIX,tian-shu.org
 DOMAIN-SUFFIX,tiangangaitp.com
+DOMAIN-SUFFIX,tibochatgpt.com
 DOMAIN-SUFFIX,tijiavip.com
 DOMAIN-SUFFIX,tikway.ai
 DOMAIN-SUFFIX,timicc.com
 DOMAIN-SUFFIX,tk1688.com
 DOMAIN-SUFFIX,tocodex.com
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,token-scope.com
 DOMAIN-SUFFIX,token115.com
+DOMAIN-SUFFIX,token8341.com
 DOMAIN-SUFFIX,tokenaas.ai
 DOMAIN-SUFFIX,tokenbuddy.cc
 DOMAIN-SUFFIX,tokencamel.com
+DOMAIN-SUFFIX,tokencdk.com
 DOMAIN-SUFFIX,tokence.co
 DOMAIN-SUFFIX,tokendos.com
 DOMAIN-SUFFIX,tokenduo.cc
 DOMAIN-SUFFIX,tokeness.ai
 DOMAIN-SUFFIX,tokenfree.dev
 DOMAIN-SUFFIX,tokenlab.one
+DOMAIN-SUFFIX,tokenlynk.online
+DOMAIN-SUFFIX,tokenmilo.com
 DOMAIN-SUFFIX,tokenmix.ai
 DOMAIN-SUFFIX,tokenports.cc
 DOMAIN-SUFFIX,tokens-forge.com
@@ -696,15 +782,18 @@ DOMAIN-SUFFIX,traxnode.com
 DOMAIN-SUFFIX,true-sota.com
 DOMAIN-SUFFIX,tryallai.com
 DOMAIN-SUFFIX,tryallapi.com
+DOMAIN-SUFFIX,trychroma.com
 DOMAIN-SUFFIX,tryflux.net
 DOMAIN-SUFFIX,tu-zi.com
 DOMAIN-SUFFIX,tvtapi.com
+DOMAIN-SUFFIX,twilio.com
 DOMAIN-SUFFIX,uiuiapi.com
 DOMAIN-SUFFIX,uiuihao.com
 DOMAIN-SUFFIX,umapis.com
 DOMAIN-SUFFIX,uncensoredlabs.dev
 DOMAIN-SUFFIX,undersky.ai
 DOMAIN-SUFFIX,uniapi.ai
+DOMAIN-SUFFIX,unorouter.ai
 DOMAIN-SUFFIX,unorouter.com
 DOMAIN-SUFFIX,upthos.com
 DOMAIN-SUFFIX,usa0.top
@@ -732,6 +821,7 @@ DOMAIN-SUFFIX,wappkit.com
 DOMAIN-SUFFIX,wawazz.xyz
 DOMAIN-SUFFIX,wbhub.site
 DOMAIN-SUFFIX,weekly-day.top
+DOMAIN-SUFFIX,weelinking.com
 DOMAIN-SUFFIX,weipangai.com
 DOMAIN-SUFFIX,weiwan.me
 DOMAIN-SUFFIX,wenjian.win
@@ -760,6 +850,7 @@ DOMAIN-SUFFIX,xeduapi.com
 DOMAIN-SUFFIX,xfastapi.ai
 DOMAIN-SUFFIX,xiamiapi.xyz
 DOMAIN-SUFFIX,xiao-he.top
+DOMAIN-SUFFIX,xiaoice.com
 DOMAIN-SUFFIX,xiaojingai.com
 DOMAIN-SUFFIX,xiaoma.best
 DOMAIN-SUFFIX,xiaoye.io
@@ -779,6 +870,8 @@ DOMAIN-SUFFIX,xn--ai-xg4e312c.com
 DOMAIN-SUFFIX,xnn.lol
 DOMAIN-SUFFIX,xraynvns.com
 DOMAIN-SUFFIX,xty.app
+DOMAIN-SUFFIX,xuanshuapi.com
+DOMAIN-SUFFIX,xuerongyizhan.cloud
 DOMAIN-SUFFIX,xxapi.ai
 DOMAIN-SUFFIX,xyc.ai
 DOMAIN-SUFFIX,xyusec.com
@@ -794,6 +887,7 @@ DOMAIN-SUFFIX,yibuapi.com
 DOMAIN-SUFFIX,yijianapi.com
 DOMAIN-SUFFIX,yiluapi.top
 DOMAIN-SUFFIX,yimingtalk.online
+DOMAIN-SUFFIX,yingsuan.top
 DOMAIN-SUFFIX,yinli.one
 DOMAIN-SUFFIX,yisama.asia
 DOMAIN-SUFFIX,yituohub.si
@@ -815,9 +909,10 @@ DOMAIN-SUFFIX,yunfei.best
 DOMAIN-SUFFIX,yunhuai.sbs
 DOMAIN-SUFFIX,yunqiao.me
 DOMAIN-SUFFIX,yunwu.ai
+DOMAIN-SUFFIX,yunwuai.cc
 DOMAIN-SUFFIX,yuveai.com
+DOMAIN-SUFFIX,yyaizh.com
 DOMAIN-SUFFIX,yyapi.cloud
-DOMAIN-SUFFIX,yyapis.com
 DOMAIN-SUFFIX,yylx.io
 DOMAIN-SUFFIX,yyrouter.cc
 DOMAIN-SUFFIX,yzapi.dev
