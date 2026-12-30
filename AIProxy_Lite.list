@@ -1,15 +1,15 @@
 # ==================================================================
 # 规则名称: 精选高频第三方 AI API 中转分流规则 (AIProxy_Lite.list - 纯海外/免翻分流版)
-# 更新时间: 2026-12-29 02:47:44
-# 包含域名: 976 个高频/多源收录中转站根域名
+# 更新时间: 2026-12-30 01:13:17
+# 包含域名: 994 个高频/多源收录中转站根域名
 # 过滤说明: 已剔除全部国内大厂、国内AI平台及全部 .cn 域名
 # 适用客户端: Loon / Surge / Shadowrocket / Clash 等
 # ==================================================================
 
 DOMAIN-SUFFIX,1008.me
 DOMAIN-SUFFIX,1024token.club
+DOMAIN-SUFFIX,10api.xyz
 DOMAIN-SUFFIX,11book.ai
-DOMAIN-SUFFIX,12ai.org
 DOMAIN-SUFFIX,131518.xyz
 DOMAIN-SUFFIX,147ai.com
 DOMAIN-SUFFIX,1zheai.com
@@ -72,6 +72,7 @@ DOMAIN-SUFFIX,aidjapi.top
 DOMAIN-SUFFIX,aifxo.com
 DOMAIN-SUFFIX,aigcbest.top
 DOMAIN-SUFFIX,aigocode.com
+DOMAIN-SUFFIX,aigrow.gg
 DOMAIN-SUFFIX,aigs.cc
 DOMAIN-SUFFIX,aihao.ai
 DOMAIN-SUFFIX,aihub.dog
@@ -110,6 +111,7 @@ DOMAIN-SUFFIX,antirefusal.com
 DOMAIN-SUFFIX,anyaigc.com
 DOMAIN-SUFFIX,anyrouter.dev
 DOMAIN-SUFFIX,anyrouter.top
+DOMAIN-SUFFIX,ap-sub.com
 DOMAIN-SUFFIX,api-route.com
 DOMAIN-SUFFIX,api-top.com
 DOMAIN-SUFFIX,api-yili.top
@@ -131,8 +133,8 @@ DOMAIN-SUFFIX,apiniuma.com
 DOMAIN-SUFFIX,apinoma.com
 DOMAIN-SUFFIX,apiporter.com
 DOMAIN-SUFFIX,apiqq.top
-DOMAIN-SUFFIX,apirouter.ai
 DOMAIN-SUFFIX,apirove.com
+DOMAIN-SUFFIX,apispace.top
 DOMAIN-SUFFIX,apito.ai
 DOMAIN-SUFFIX,apitokenroute.com
 DOMAIN-SUFFIX,apitokens.market
@@ -146,6 +148,7 @@ DOMAIN-SUFFIX,atlascloud.ai
 DOMAIN-SUFFIX,augmunt.com
 DOMAIN-SUFFIX,autorouter.top
 DOMAIN-SUFFIX,aveeai.xyz
+DOMAIN-SUFFIX,azyun.com
 DOMAIN-SUFFIX,b.ai
 DOMAIN-SUFFIX,bailili.top
 DOMAIN-SUFFIX,banana.dev
@@ -209,6 +212,7 @@ DOMAIN-SUFFIX,chaselux.com
 DOMAIN-SUFFIX,chatnewai.com
 DOMAIN-SUFFIX,cheapbuddy.cc
 DOMAIN-SUFFIX,chengxuji.space
+DOMAIN-SUFFIX,chengzi-api.com
 DOMAIN-SUFFIX,chenhijsdjklasdjkapsojdoa.asia
 DOMAIN-SUFFIX,cherryin.net
 DOMAIN-SUFFIX,china-ai-arbitrage.xyz
@@ -497,6 +501,7 @@ DOMAIN-SUFFIX,linoroute.com
 DOMAIN-SUFFIX,litehub.cc
 DOMAIN-SUFFIX,litellm.ai
 DOMAIN-SUFFIX,llm.pm
+DOMAIN-SUFFIX,llmroute.top
 DOMAIN-SUFFIX,lmuai.ai
 DOMAIN-SUFFIX,logicbitapi.top
 DOMAIN-SUFFIX,longluxxx.asia
@@ -512,9 +517,11 @@ DOMAIN-SUFFIX,lwylink.xyz
 DOMAIN-SUFFIX,lyapunov-vector.com
 DOMAIN-SUFFIX,magicai.click
 DOMAIN-SUFFIX,magicpic.art
+DOMAIN-SUFFIX,mahuatv.me
 DOMAIN-SUFFIX,makernice.com
 DOMAIN-SUFFIX,martllm.com
 DOMAIN-SUFFIX,maya.today
+DOMAIN-SUFFIX,maynor1024.live
 DOMAIN-SUFFIX,mazal.lol
 DOMAIN-SUFFIX,mcapple.top
 DOMAIN-SUFFIX,mcgrox.top
@@ -528,6 +535,7 @@ DOMAIN-SUFFIX,menghuan.si
 DOMAIN-SUFFIX,meta-api.vip
 DOMAIN-SUFFIX,meta-stone.com
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,mgoole.com
 DOMAIN-SUFFIX,mhoo.cc
 DOMAIN-SUFFIX,micuapi.ai
 DOMAIN-SUFFIX,middleman.asia
@@ -552,6 +560,7 @@ DOMAIN-SUFFIX,moxai.ai
 DOMAIN-SUFFIX,moxin.studio
 DOMAIN-SUFFIX,moyunai.net
 DOMAIN-SUFFIX,moyuu.cc
+DOMAIN-SUFFIX,muart.ai
 DOMAIN-SUFFIX,mumuai.top
 DOMAIN-SUFFIX,muzeai.top
 DOMAIN-SUFFIX,mxwell.ai
@@ -675,6 +684,7 @@ DOMAIN-SUFFIX,qqbai.cc
 DOMAIN-SUFFIX,qqqrouter.ai
 DOMAIN-SUFFIX,qtgpt.top
 DOMAIN-SUFFIX,quanzil.com
+DOMAIN-SUFFIX,quickrouter.ai
 DOMAIN-SUFFIX,quicksilverpro.io
 DOMAIN-SUFFIX,qweapi.com
 DOMAIN-SUFFIX,qystart.top
@@ -721,6 +731,7 @@ DOMAIN-SUFFIX,sensoft.top
 DOMAIN-SUFFIX,shadowai.xyz
 DOMAIN-SUFFIX,shannonapi.xyz
 DOMAIN-SUFFIX,share-codex.top
+DOMAIN-SUFFIX,shencha.top
 DOMAIN-SUFFIX,shenmeai.vip
 DOMAIN-SUFFIX,shenwenai.com
 DOMAIN-SUFFIX,shferry.com
@@ -744,6 +755,7 @@ DOMAIN-SUFFIX,songbey.com
 DOMAIN-SUFFIX,soruxgpt.com
 DOMAIN-SUFFIX,soulrouter.cc
 DOMAIN-SUFFIX,spacetimeai.cc
+DOMAIN-SUFFIX,spadaapi.com
 DOMAIN-SUFFIX,sparkcode.top
 DOMAIN-SUFFIX,sssaiapi.com
 DOMAIN-SUFFIX,ssszhuo.com
@@ -754,6 +766,7 @@ DOMAIN-SUFFIX,suanniao.shop
 DOMAIN-SUFFIX,suanzhou.top
 DOMAIN-SUFFIX,subrouter.ai
 DOMAIN-SUFFIX,sudocode.chat
+DOMAIN-SUFFIX,suheapi.com
 DOMAIN-SUFFIX,sujinai.com
 DOMAIN-SUFFIX,sulianai.com
 DOMAIN-SUFFIX,superai.sbs
@@ -801,6 +814,7 @@ DOMAIN-SUFFIX,tokenlynk.online
 DOMAIN-SUFFIX,tokenmilo.com
 DOMAIN-SUFFIX,tokenmix.ai
 DOMAIN-SUFFIX,tokenports.cc
+DOMAIN-SUFFIX,tokenrail.org
 DOMAIN-SUFFIX,tokens-forge.com
 DOMAIN-SUFFIX,toklab.ai
 DOMAIN-SUFFIX,tokone.ai
@@ -871,6 +885,7 @@ DOMAIN-SUFFIX,wokey.ai
 DOMAIN-SUFFIX,woofapi.com
 DOMAIN-SUFFIX,worldbase.ai
 DOMAIN-SUFFIX,wukong.support
+DOMAIN-SUFFIX,wumuai.com
 DOMAIN-SUFFIX,wuyinkeji.com
 DOMAIN-SUFFIX,wuyouai.online
 DOMAIN-SUFFIX,wxksai.com
@@ -885,12 +900,14 @@ DOMAIN-SUFFIX,xdcn.top
 DOMAIN-SUFFIX,xeduapi.com
 DOMAIN-SUFFIX,xfastapi.ai
 DOMAIN-SUFFIX,xiamiapi.xyz
+DOMAIN-SUFFIX,xianshe.com
 DOMAIN-SUFFIX,xiao-he.top
 DOMAIN-SUFFIX,xiaoice.com
 DOMAIN-SUFFIX,xiaojingai.com
 DOMAIN-SUFFIX,xiaoma.best
 DOMAIN-SUFFIX,xiaoye.io
 DOMAIN-SUFFIX,ximo.mom
+DOMAIN-SUFFIX,xindu.xyz
 DOMAIN-SUFFIX,xingcyj.com
 DOMAIN-SUFFIX,xingwan.store
 DOMAIN-SUFFIX,xingya.site
@@ -971,6 +988,7 @@ DOMAIN-SUFFIX,zetatechs.com
 DOMAIN-SUFFIX,zeusnorun.com
 DOMAIN-SUFFIX,zhangsan.yun
 DOMAIN-SUFFIX,zhiduapi.cc
+DOMAIN-SUFFIX,zhongzhuancha.com
 DOMAIN-SUFFIX,zhongzhuanjiance.com
 DOMAIN-SUFFIX,zhongzhuantuijian.com
 DOMAIN-SUFFIX,zhtec.xyz
